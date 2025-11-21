@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Zoo System</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <h1>Zoo System - Gerenciamento do zoológico</h1>
+    <h2>Cadastro de Animais</h2>
+
+    <form id="formPet">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="text" id="descricao" placeholder="Descrição" required>
+        <input type="text" id="data_nascimento" placeholder="Data de Nascimento" required>
+        <input type="text" id="especie" placeholder="Espécie" required>
+        <input type="text" id="habitat" placeholder="Habitat" required>
+        <input type="text" id="pais_origem" placeholder="País de Origem" required>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <h2>Lista de Animais Cadastrados</h2>
+    <ul id="lista-animais"></ul>
+
+    <h2>Editar Animal</h2>
+
+    <form id="formEditar" style="display:none;">
+        <input type="hidden" id="edit-id">
+
+        <input type="text" id="edit-nome" placeholder="Nome" required>
+        <input type="text" id="edit-descricao" placeholder="Descrição" required>
+        <input type="text" id="edit-data-nascimento" placeholder="Data de Nascimento" required>
+        <input type="text" id="edit-especie" placeholder="Espécie" required>
+        <input type="text" id="edit-habitat" placeholder="Habitat" required>
+        <input type="text" id="edit-pais-origem" placeholder="País de Origem" required>
+
+        <button type="submit">Salvar alterações</button>
+        <button type="button" onclick="cancelarEdicaoAnimal()">Cancelar</button>
+    </form>
+
+<hr style="margin: 50px 0; border: 3px solid #014209;">
+
+    <h2>Cadastro de Cuidados</h2>
+    
+    <form id="formCuidado">
+        <input type="text" id="cuidado-nome" placeholder="Nome do Cuidado" required>
+        <input type="text" id="cuidado-descricao" placeholder="Descrição do procedimento" required>
+        <input type="text" id="cuidado-frequencia" placeholder="Frequência (ex: Diária, Mensal)" required>
+        <button type="submit">Cadastrar Cuidado</button>
+    </form>
+
+    <h2>Lista de Cuidados Cadastrados</h2>
+    <ul id="lista-cuidados"></ul>
+
+    <h2>Editar Cuidado</h2>
+    <div id="area-editar-cuidado" style="display:none; background-color: #f9f9f9; padding: 15px; border: 1px solid #ddd; margin-top: 20px;">
+        <form id="formEditarCuidado">
+            <input type="hidden" id="edit-cuidado-id">
+            
+            <label>Nome:</label>
+            <input type="text" id="edit-cuidado-nome" required><br><br>
+            
+            <label>Descrição:</label>
+            <input type="text" id="edit-cuidado-descricao" required><br><br>
+            
+            <label>Frequência:</label>
+            <input type="text" id="edit-cuidado-frequencia" required><br><br>
+
+            <button type="submit">Salvar Alterações</button>
+            <button type="button" onclick="cancelarEdicaoCuidado()">Cancelar</button>
+        </form>
+    </div>
+
+</body>
+</html>
